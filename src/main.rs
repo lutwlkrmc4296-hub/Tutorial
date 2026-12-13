@@ -1,15 +1,11 @@
 pub mod app;
-
 pub mod event;
-
 pub mod ui;
-
 pub mod tui;
-
 pub mod key;
 
 use app::App;
-use color_eyre::{Result, eyre::Ok};
+use color_eyre::Result;
 use event::{Event, EventHandler};
 use ratatui::{Terminal, backend::CrosstermBackend};
 use tui::Tui;
